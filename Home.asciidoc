@@ -1,6 +1,0 @@
-!hoge
-MFC
--aaa
--bbb  
-
-
