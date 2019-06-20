@@ -3,4 +3,8 @@ MFC
 -bbb  
 
 
+Qt  
+-aaa  
+-bbb  
+
 
