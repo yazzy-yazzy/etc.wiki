@@ -1,0 +1,6 @@
+!hoge
+MFC
+-aaa
+-bbb  
+
+
